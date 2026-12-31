@@ -1,0 +1,11 @@
+name = "telegram-miniapp-security-example"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+[observability]
+enabled = false
+[[durable_objects.bindings]]
+name = "REPLAY"
+class_name = "ReplayGuard"
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ReplayGuard"]
